@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Preset isAutoSaved="true" xmlns="urn:schemas-nliteos-com:pn.v1">
+	<Date>06/30/2026 15:33:13</Date>
+	<Version>1.1</Version>
+	<AppInfo>
+		<Version>2026.6.11200</Version>
+		<Licensed>No</Licensed>
+		<Protections>Yes</Protections>
+		<Host>Windows 11 Professional 25H2 x64 - 10.0.26200.8737 (tr-TR)</Host>
+	</AppInfo>
+	<ImageInfo>
+		<Version mode="offline">Windows 11 EnterpriseS 24H2 x64 - 10.0.26100.1742 (tr-TR)</Version>
+		<GUID>{859A6AD5-1905-42EF-9EBD-7B0219689D01}</GUID>
+	</ImageInfo>
+	<RemoveComponents AppRemovalMode="DISM">
+		<c>1527c705-839a-4832-9118-54d4bd6a0c89 'File Picker'</c>
+		<c>adamclient 'Active Directory Hafif Dizin Hizmetleri (AD LDS)'</c>
+		<c>appv 'Uygulama Sanallaştırma (App-V)'</c>
+		<c>assembly.net '.NET assembly önbelleği'</c>
+		<c>branchcacheclient 'Şube Önbellek İstemcisi'</c>
+		<c>c5e2524a-ea46-4f67-841f-6a9465d9d515 'Dosya Gezgini (Legacy)'</c>
+		<c>datacenterbridging 'Veri Merkezi Köprüleme (DCB)'</c>
+		<c>e2a4f912-2574-4a75-9bb0-0d023378592b 'Uygulama Çözümleyici'</c>
+		<c>easeofaccessthemes 'Kolay Erişim Temaları'</c>
+		<c>embeddedexperience 'Cihaz Kilitleme (Yerleşik Deneyim)'</c>
+		<c>enhancedstorage 'Geliştirilmiş Depolama'</c>
+		<c>enterpriseclientsync 'Çalışma Klasörleri İstemci'</c>
+		<c>f46d4000-fd22-4db4-ac8e-4e1ddde828fe 'Klasör Önerileri iletişim kutusu ekle'</c>
+		<c>fciclient 'Dosya Sunucusu Kaynak Yöneticisi'</c>
+		<c>help 'Windows Yardım İçeriği'</c>
+		<c>helpsupport 'Yardım dosyası desteği (CHM)'</c>
+		<c>ias 'İnternet Kimlik Doğrulama Hizmeti (IAS)'</c>
+		<c>iis 'İnternet Bilgi Sunucusu (IIS)'</c>
+		<c>internetexplorer32 'Internet Explorer - 32 bit'</c>
+		<c>kerneldebug 'Çekirdek Hata Ayıklama'</c>
+		<c>la57 '57 bit Doğrusal Adresleme'</c>
+		<c>langime 'Giriş Yöntemi Düzenleyicisi (IME)'</c>
+		<c>langimejp 'Japanese (IME)'</c>
+		<c>langimeko 'Korean (IME)'</c>
+		<c>langimetc 'Chinese Traditional (IME)'</c>
+		<c>lxss 'Linux için Windows Alt Sistemi'</c>
+		<c>manifestbackup 'Manifesto Yedekleme (WinSxS\Yedekleme)'</c>
+		<c>mediacodec 'Windows Medya Kodekleri'</c>
+		<c>mediacodec32 'Windows Medya Kodekleri - 32 bit'</c>
+		<c>mediacodeccore 'Windows Medya Kodekleri (Çekirdek)'</c>
+		<c>mediafoundation32 'Medya Vakfı - 32 bit'</c>
+		<c>mediaplayer 'Windows Medya Oynatıcı'</c>
+		<c>mediaplayer32 'Windows Medya Oynatıcı - 32 bit'</c>
+		<c>mediaplayernetworksharing 'WMP Ağ Paylaşım Hizmeti'</c>
+		<c>mediaplayernetworksharing32 'WMP Ağ Paylaşım Hizmeti - 32 bit'</c>
+		<c>microsoft.accountscontrol 'E-posta ve hesaplar'</c>
+		<c>microsoft.asynctextservice 'AsyncTextService'</c>
+		<c>microsoft.bioenrollment 'Windows Hello Kurulumu'</c>
+		<c>microsoft.creddialoghost 'Kimlik Bilgisi İletişim Kutusu'</c>
+		<c>microsoft.lockapp 'Windows Varsayılan Kilit Ekranı'</c>
+		<c>microsoft.microsoftedgedevtoolsclient 'Microsoft Edge DevTools İstemcisi'</c>
+		<c>microsoft.sechealthui 'Windows Defender'</c>
+		<c>microsoft.win32webviewhost 'Masaüstü Uygulaması Web Görüntüleyicisi'</c>
+		<c>microsoft.windows.assignedaccesslockapp 'Atanmış Erişim Kilidi uygulaması'</c>
+		<c>microsoft.windows.capturepicker 'Yakalama Seçici'</c>
+		<c>microsoft.windows.contentdeliverymanager 'İçerik Dağıtım Yöneticisi'</c>
+		<c>microsoft.windows.narratorquickstart 'Ekran Okuyucusu'</c>
+		<c>microsoft.windows.oobenetworkcaptiveportal 'Giriş Portalı Akışı'</c>
+		<c>microsoft.windows.oobenetworkconnectionflow 'Ağ Bağlantısı Akışı'</c>
+		<c>microsoft.windows.parentalcontrols 'Microsoft Family Safety'</c>
+		<c>microsoft.windows.peopleexperiencehost 'Windows Kabuk Deneyimi'</c>
+		<c>microsoft.windows.pinningconfirmationdialog 'PinningConfirmationDialog'</c>
+		<c>microsoft.windows.secureassessmentbrowser 'Sınav Zamanı'</c>
+		<c>microsoft.xboxgamecallableui 'Xbox Game UI'</c>
+		<c>microsoftwindows.client.aix 'Windows Copilot (Windows Özellik Deneyimi Paketi)'</c>
+		<c>mobilepc 'Mobil Bilgisayar'</c>
+		<c>mobilepc_location 'Konum Bildirimleri'</c>
+		<c>mobilepc_networkprojection 'Ağ Projeksiyonu'</c>
+		<c>mobilepc_sensors 'Sensörler'</c>
+		<c>msmq 'Microsoft İleti Sırası (MSMQ)'</c>
+		<c>multipointconnector 'Çok Noktalı Konektör'</c>
+		<c>ncb 'Ağ Bağlantı Aracısı'</c>
+		<c>ncsiuwpapp 'Ağ Bağlantı Durumu Göstergesi (NCSI)'</c>
+		<c>otherthemes 'Windows Kişiselleştirme Temaları'</c>
+		<c>photoviewer 'Fotoğraf Görüntüleyici'</c>
+		<c>photoviewer32 'Fotoğraf Görüntüleyici - 32 bit'</c>
+		<c>powershellise32 'PowerShell ISE - 32 bit'</c>
+		<c>rdc 'Uzaktan Diferansiyel Sıkıştırma (RDC)'</c>
+		<c>rdpclient32 'Uzak Masaüstü İstemcisi - 32 bit'</c>
+		<c>remoteaccessservice 'Yönlendirme ve Uzaktan Erişim Hizmeti'</c>
+		<c>remoteactivex32 'Uzak Masaüstü Hizmetleri ActiveX İstemcisi - 32 bit'</c>
+		<c>remoteassistance 'Uzaktan Yardım'</c>
+		<c>remotefx 'Uzaktan Kumanda FX'</c>
+		<c>remoteportredirector 'Uzak Masaüstü Hizmetleri Bağlantı Noktası Yönlendiricisi'</c>
+		<c>sharemediacpl 'Medya Paylaşımı Denetim Masası'</c>
+		<c>simpletcp 'Basit TCP/IP hizmetleri'</c>
+		<c>smbdirect 'SMB Doğrudan (RDMA)'</c>
+		<c>sourcessxsdir 'Manuel özellik deposu'</c>
+		<c>supportdir 'Destek Dizini'</c>
+		<c>sysmon</c>
+		<c>systemrestore 'Sistem Geri Yükleme'</c>
+		<c>telnetclient 'Telnet İstemcisi'</c>
+		<c>textprediction 'Metin tahmini'</c>
+		<c>tftpclient 'TFTP istemcisi'</c>
+		<c>uev 'Kullanıcı Deneyimi Sanallaştırma (UE-V)'</c>
+		<c>vpn 'Sanal Özel Ağ (VPN) desteği'</c>
+		<c>wallet 'Cüzdan Hizmeti'</c>
+		<c>wallpaperdefault 'Duvar Kağıdı (Varsayılan)'</c>
+		<c>wallpapers 'Duvar Kağıtları (Temalar)'</c>
+		<c>windows.cbspreview 'Windows Barkod Önizlemesi'</c>
+		<c>windowstogo 'Windows To Go'</c>
+		<c>winocr 'Windows TIFF Filtresi (OCR)'</c>
+		<c>winsat 'Windows Sistem Değerlendirme Aracı (WinSAT)'</c>
+		<c>xbox 'Xbox - Çekirdek'</c>
+	</RemoveComponents>
+	<Compatibility>
+		<ComponentFeatures>
+			<Feature enabled="no">NetworkDiscovery</Feature>
+			<Feature enabled="yes">Battle.net</Feature>
+			<Feature enabled="no">VSS</Feature>
+			<Feature enabled="no">YubiKey</Feature>
+			<Feature enabled="no">Bluetooth</Feature>
+			<Feature enabled="no">CapFrameX</Feature>
+			<Feature enabled="yes">Discord</Feature>
+			<Feature enabled="no">Docker</Feature>
+			<Feature enabled="no">Recommended-Tablet</Feature>
+			<Feature enabled="yes">FileSharing</Feature>
+			<Feature enabled="yes">EAC</Feature>
+			<Feature enabled="no">SnippingTool</Feature>
+			<Feature enabled="yes">LegacyGames</Feature>
+			<Feature enabled="yes">NightLight</Feature>
+			<Feature enabled="no">Hyper-V</Feature>
+			<Feature enabled="no">iCloud</Feature>
+			<Feature enabled="yes">USBCamera</Feature>
+			<Feature enabled="no">Kaspersky</Feature>
+			<Feature enabled="yes">OOBE</Feature>
+			<Feature enabled="yes">OfficeSupport</Feature>
+			<Feature enabled="yes">AppxSupport</Feature>
+			<Feature enabled="yes">Netflix</Feature>
+			<Feature enabled="yes">NvidiaSetup</Feature>
+			<Feature enabled="no">OneNote</Feature>
+			<Feature enabled="no">PITR</Feature>
+			<Feature enabled="no">SamsungSwitch</Feature>
+			<Feature enabled="no">VPN</Feature>
+			<Feature enabled="yes">ServicingStack</Feature>
+			<Feature enabled="yes">ShellSearchSupport</Feature>
+			<Feature enabled="yes">SFC</Feature>
+			<Feature enabled="yes">DefaultFonts</Feature>
+			<Feature enabled="yes">Spotify</Feature>
+			<Feature enabled="yes">Scanning</Feature>
+			<Feature enabled="yes">TeamViewer</Feature>
+			<Feature enabled="no">USBModem</Feature>
+			<Feature enabled="yes">USB</Feature>
+			<Feature enabled="no">AppGuard</Feature>
+			<Feature enabled="no">RDPServer</Feature>
+			<Feature enabled="yes">VideoPlayback</Feature>
+			<Feature enabled="yes">VisualStudio</Feature>
+			<Feature enabled="yes">Activation</Feature>
+			<Feature enabled="no">WFC</Feature>
+			<Feature enabled="yes">WindowsUpdate</Feature>
+			<Feature enabled="no">SafeMode</Feature>
+			<Feature enabled="yes">WinSetup</Feature>
+			<Feature enabled="yes">WindowsStore</Feature>
+			<Feature enabled="yes">WLAN</Feature>
+			<Feature enabled="yes">Printing</Feature>
+			<Feature enabled="yes">HostRefresh</Feature>
+			<Feature enabled="yes">Recommended-All</Feature>
+		</ComponentFeatures>
+		<MachineDrivers>
+			<Machine enabled="yes">HostMachine</Machine>
+			<Machine enabled="no">Hyper-V VM</Machine>
+			<Machine enabled="no">Parallels VM</Machine>
+			<Machine enabled="no">Virtual Box VM</Machine>
+			<Machine enabled="no">VMware VM</Machine>
+		</MachineDrivers>
+	</Compatibility>
+	<Unattended mode="0">
+		<settings pass="windowsPE">
+			<component name="Microsoft-Windows-International-Core-WinPE">
+				<CopyOobe>true</CopyOobe>
+			</component>
+		</settings>
+	</Unattended>
+	<Tweaks>
+		<Settings>
+			<TweakGroup name="Explorer">
+				<Tweak name="Advanced\Hidden">1</Tweak>
+				<Tweak name="Explorer\HubMode">1</Tweak>
+				<Tweak name=".jpg\PhotoViewer.FileAssoc.Tiff">PhotoViewer.FileAssoc.Tiff</Tweak>
+			</TweakGroup>
+			<TweakGroup name="Privacy">
+				<Tweak name="MicrosoftEdge\PhishingFilter\Enabledv9">0</Tweak>
+				<Tweak name="Rules\NumberOfSIUFInPeriod">0</Tweak>
+				<Tweak name="System\AllowLocation">0</Tweak>
+				<Tweak name="AppSettings\Skype-UserConsentAccepted">0</Tweak>
+				<Tweak name="Explorer\ShowFrequent">0</Tweak>
+				<Tweak name="Privacy\TailoredExperiencesWithDiagnosticDataEnabled">0</Tweak>
+				<Tweak name="DataCollection\AllowTelemetry">0</Tweak>
+				<Tweak name="BackgroundAccessApplications\GlobalUserDisabled">1</Tweak>
+				<Tweak name="phoneCallHistory\Value">Deny</Tweak>
+				<Tweak name="email\Value">Deny</Tweak>
+				<Tweak name="userDataTasks\Value">Deny</Tweak>
+				<Tweak name="contacts\Value">Deny</Tweak>
+				<Tweak name="chat\Value">Deny</Tweak>
+				<Tweak name="radios\Value">Deny</Tweak>
+				<Tweak name="appDiagnostics\Value">Deny</Tweak>
+				<Tweak name="AdvertisingInfo\Enabled">0</Tweak>
+			</TweakGroup>
+			<TweakGroup name="TaskbarTweaks">
+				<Tweak name="TaskbarDeveloperSettings\TaskbarEndTask">1</Tweak>
+			</TweakGroup>
+			<TweakGroup name="WindowsUpdateTasks">
+				<Tweak name="CrossDeviceUpdate\CrossDeviceUpdate">0</Tweak>
+				<Tweak name="DevHomeUpdate\DevHomeUpdate">0</Tweak>
+				<Tweak name="EdgeUpdate\EdgeUpdate">0</Tweak>
+				<Tweak name="OutlookUpdate\OutlookUpdate">0</Tweak>
+			</TweakGroup>
+		</Settings>
+	</Tweaks>
+	<ApplyOptions>
+		<ImageTasks>
+			<Task>imageSaveRebuild</Task>
+			<Task>imageFormatWim</Task>
+			<Task>imageOptionsCreateIso</Task>
+		</ImageTasks>
+		<AutoIsoFile>C:\Users\ANIL\Desktop\NTLite.iso</AutoIsoFile>
+		<Commands>
+			<PostApply>
+				<!--<Command>cmd /C echo Example from "[MOUNTDIR]\Windows" &amp; pause</Command>-->
+				<!--<Command>cmd /C dism /image:"[MOUNTDIR]" /get-intl</Command>-->
+				<!--<Command>C:\PathToScript\test.cmd</Command>-->
+			</PostApply>
+		</Commands>
+	</ApplyOptions>
+</Preset>
