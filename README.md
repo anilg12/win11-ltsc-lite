@@ -63,9 +63,9 @@ Windows 11 Enterprise LTSC 2024 tabanlı, **NTLite ile hafifletilmiş** bir kuru
 |---|---|
 | **Temel imaj** | Windows 11 Enterprise LTSC 2024 · Build 26100 · resmi Microsoft imajı |
 | **SHA-256** (ürettiğim ISO) | `381B1F33DCFD15B4FBA5A6451C8FE2B65648E3EFE8D115F44539A4E30F9F5B64` |
-| **VirusTotal** | _Tarama linki buraya eklenecek_ |
+| **En güçlü doğrulama** | `preset.xml`'i **kendi** resmi ISO'nuza uygulayıp aynısını üretmeniz |
 
-Kendi ISO'nuzu kurmadan önce **VirusTotal'da taramanız** önerilir. Hash, dosyanın bozulmadan/değiştirilmeden indiğini doğrular — ama her durumda kendi taramanızı yapın.
+Bu repo bir ISO **dağıtmadığı** için merkezi bir tarama linki (ör. VirusTotal) yok — zaten paylaşılan bir ISO olmadığından taranacak bir şey de yok. Asıl güvence şu: ISO'yu **kendi temiz Microsoft kaynağınızdan**, bu repodaki `preset.xml` ile **kendiniz üretiyorsunuz**. İçine ne girdiğini `preset.xml` satır satır gösterir; SHA-256 ise dosya bütünlüğünü doğrular. Yine de kendi ürettiğiniz ISO'yu kurmadan önce dilediğiniz antivirüsle taramanız önerilir.
 
 ---
 
