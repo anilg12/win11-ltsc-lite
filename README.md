@@ -20,7 +20,7 @@
 
 Windows 11 Enterprise LTSC 2024 tabanlı, **NTLite ile hafifletilmiş** bir kurulum yapılandırması. Amaç: eski veya ikincil makinelerde gereksiz yük olmadan çalışan, telemetrisi kısılmış, yalın bir sistem.
 
-**Bu repoda ISO yok** — Microsoft'un imajını yeniden dağıtmak lisansa aykırı. Onun yerine "tarif" var: `preset.xml`. Bunu kendi resmi ISO'nuza uygulayıp birebir aynı sonucu **kendiniz üretirsiniz**. Yani bana güvenmenize gerek yok.
+**Bu repoda ISO yok**, Microsoft'un imajını yeniden dağıtmak lisansa aykırı. Onun yerine tarifi var: `preset.xml`. Bunu kendi resmi ISO'nuza uygulayıp aynı sonucu **kendiniz üretiyorsunuz**, yani bana güvenmenize gerek yok.
 
 ---
 
@@ -36,12 +36,12 @@ Windows 11 Enterprise LTSC 2024 tabanlı, **NTLite ile hafifletilmiş** bir kuru
 
 ## Neler değişti
 
-- **94 bileşen kaldırıldı** — Xbox, Copilot, eski medya araçları ve benzeri yükler
-- **Telemetri güvenlik seviyesine indirildi**, izleme kapatıldı
-- **Windows Update ve Güvenlik Duvarı korundu** → LTSC sayesinde **2034'e kadar** güvenlik güncellemesi
+- **94 bileşen kaldırıldı:** Xbox, Copilot, eski medya araçları ve benzerleri
+- **Telemetri en alt seviyede (Security)**, izleme kapalı
+- **Windows Update ve Güvenlik Duvarı yerinde**, LTSC olduğu için **2034'e kadar** güvenlik güncellemesi geliyor
 
 > [!WARNING]
-> Bu **agresif** bir sürüm. Hafiflik uğruna **VPN istemcisi, Sistem Geri Yükleme ve Windows Defender arayüzü** de kaldırıldı. Bu yüzden bunu tam teşekküllü bir kurumsal iş makinesi değil; **hafif, ikincil, kiosk / test / atölye** tipi sistemler için düşünün. Tam liste için `preset.xml` dosyasına bakın.
+> Bu **agresif** bir sürüm. Hafif olsun diye **VPN istemcisi, Sistem Geri Yükleme ve Windows Defender arayüzü** de gitti. O yüzden ana iş makinesi için değil, **ikincil, kiosk, test ya da atölye** makineleri için düşündüm. Tam liste `preset.xml` içinde.
 
 ---
 
@@ -53,7 +53,7 @@ Windows 11 Enterprise LTSC 2024 tabanlı, **NTLite ile hafifletilmiş** bir kuru
 4. **Ön Ayarlar → İçe Aktar** ile bu repodaki `preset.xml` dosyasını yükleyin.
 5. **Uygula → İşlemi Başlat** ile yeni ISO'nuzu oluşturun.
 
-Çıkan ISO, sizin temiz kaynağınızdan, bu preset ile üretildiği için tamamen sizin kontrolünüzdedir.
+ISO sizin temiz kaynağınızdan, bu preset ile üretildiği için tamamen sizin kontrolünüzde.
 
 ---
 
@@ -61,11 +61,11 @@ Windows 11 Enterprise LTSC 2024 tabanlı, **NTLite ile hafifletilmiş** bir kuru
 
 | | |
 |---|---|
-| **Temel imaj** | Windows 11 Enterprise LTSC 2024 · Build 26100 · resmi Microsoft imajı |
+| **Temel imaj** | Windows 11 Enterprise LTSC 2024, build 26100, resmi Microsoft imajı |
 | **SHA-256** (ürettiğim ISO) | `381B1F33DCFD15B4FBA5A6451C8FE2B65648E3EFE8D115F44539A4E30F9F5B64` |
 | **En güçlü doğrulama** | `preset.xml`'i **kendi** resmi ISO'nuza uygulayıp aynısını üretmeniz |
 
-Bu repo bir ISO **dağıtmadığı** için merkezi bir tarama linki (ör. VirusTotal) yok — zaten paylaşılan bir ISO olmadığından taranacak bir şey de yok. Asıl güvence şu: ISO'yu **kendi temiz Microsoft kaynağınızdan**, bu repodaki `preset.xml` ile **kendiniz üretiyorsunuz**. İçine ne girdiğini `preset.xml` satır satır gösterir; SHA-256 ise dosya bütünlüğünü doğrular. Yine de kendi ürettiğiniz ISO'yu kurmadan önce dilediğiniz antivirüsle taramanız önerilir.
+Paylaşılan bir ISO olmadığı için VirusTotal gibi bir tarama linki de yok. ISO'yu **kendi Microsoft kaynağınızdan** bu `preset.xml` ile **kendiniz üretiyorsunuz**; içine ne girdiğini `preset.xml` satır satır gösteriyor, SHA-256 de benim ürettiğim dosyayla karşılaştırmak için. Yine de kurmadan önce kendi antivirüsünüzle taramanızı öneririm.
 
 ---
 
@@ -76,5 +76,5 @@ Microsoft Windows, Microsoft Corporation'ın tescilli ürünüdür ve telif hakk
 ---
 
 <p align="center">
-  <sub>Bütünlük doğrulanabilir · kurmadan önce tarayın · <a href="https://github.com/anilg12">github.com/anilg12</a></sub>
+  <sub>Anıl Gül · <a href="https://github.com/anilg12">github.com/anilg12</a></sub>
 </p>
